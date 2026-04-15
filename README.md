@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**hhlace/hhlace** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Hernán 👋 (henry)
 
-Here are some ideas to get you started:
+Full-stack developer from Argentina 🇦🇷  
+Building fast, product-focused web apps with modern tools + AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I do
+- Frontend-heavy full-stack (React, Next.js, TypeScript)
+- Build MVPs fast with strong UX focus
+- Integrate AI into real-world products
+- Work on energy platforms at RELP (LCOE modeling, tender systems)
+
+## 🧠 Currently exploring
+- AI agents & developer workflows
+- Automation systems for real businesses
+- Fast product iteration using tools like Cursor, Codex, Claude
+
+## 🛠 Tech stack
+- Frontend: React, Next.js, TypeScript
+- Backend: Node.js, Express
+- Data: MongoDB, APIs
+- Tools: Vercel, GitHub, Cursor, OpenAI APIs
+
+## 📫 Reach me
+- Portfolio: [henryh.me](https://hhdev-six.vercel.app)
+- LinkedIn: [Hernan Hlace](https://www.linkedin.com/in/hernan-hlace/)
